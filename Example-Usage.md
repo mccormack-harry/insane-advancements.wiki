@@ -1,5 +1,4 @@
-<p align="center"><img src="https://github.com/haz8989/insane-advancements/wiki/img/tutorial.png" alt="Tutorial" width="75%"/></p>
-
+![Tutorial](img/tutorial.png)
 ```java
 public class InsaneExample extends JavaPlugin {
     @Override
